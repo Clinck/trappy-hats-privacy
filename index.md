@@ -1,6 +1,6 @@
 # Trappy Hats — Privacy Policy
 
-_Last updated: 25 November 2026_
+_Last updated: 26 November 2026_
 
 [Support / Assistance](support.html)
 
@@ -10,8 +10,8 @@ contact [cgougeon.pro@gmail.com](mailto:cgougeon.pro@gmail.com).
 ## Progress saved on your device
 
 The game saves your progress, heroes, equipment, gems and settings locally on your
-device. We do not operate a server that receives your saved game. The game does not
-provide its own cloud-save service. Your device's backup settings may separately
+device. The optional private player profile described below records selected progress
+statistics. It cannot restore your saved game. Your device's backup settings may separately
 include app data. Deleting the app removes its local data; this does not delete
 Apple's purchase history, Game Center records or any device backups.
 
@@ -20,7 +20,8 @@ records locally, so it can submit the right records for each account.
 
 ## Advertising — Google AdMob
 
-The game offers optional rewarded ads in exchange for in-game rewards. AdMob may
+The game can show full-screen ads at the start of a run and offers optional
+rewarded ads in exchange for in-game rewards. AdMob may
 process IP addresses and approximate location, device and app identifiers, ad views
 and interactions, app interactions, crash information and performance diagnostics.
 These data support advertising, measurement, analytics, SDK improvements and fraud
@@ -37,7 +38,28 @@ Read [Google's partner-site information](https://policies.google.com/technologie
 and [Google's Privacy Policy](https://policies.google.com/privacy) for its handling,
 retention, international processing and privacy controls.
 
-## Optional game analytics — Google Analytics for Firebase
+## Optional basic game statistics and private player profile
+
+If you enable basic game statistics, we count stage attempts, outcomes, boss
+arrivals and tutorial completions. We retain daily totals by stage for up to
+90 days. The requests contain no player identifier. We use the totals to
+understand where players get stuck and improve game balance.
+
+You can separately enable a private player profile. It contains your hero class,
+character level, highest unlocked campaign level, equipped item codes and best
+Endless kill count. We use it to understand player progression and evaluate a future
+leaderboard. It is visible to the developer. We store a hash of a random code
+generated for your installation to update the same profile. The profile contains
+no name, email address, Game Center ID, or purchase history. The profile and the
+daily totals are stored in Google Cloud Firestore in Paris. We expire profiles
+90 days after the last update.
+
+In **Settings → Game analytics**, you can turn off basic statistics or open
+**Private player profile** to turn off profile sharing and request deletion
+from this installation. Open the game with an internet connection to complete a
+pending deletion. You can continue playing with either option off.
+
+## Optional detailed game analytics — Google Analytics for Firebase
 
 If you choose **Share detailed analytics**, Google Analytics for Firebase receives app activity
 such as your first open, sessions and foreground play time, screens and shop sections visited,
