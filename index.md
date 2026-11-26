@@ -1,6 +1,6 @@
 # Trappy Hats — Privacy Policy
 
-_Last updated: 17 November 2026_
+_Last updated: 25 November 2026_
 
 [Support / Assistance](support.html)
 
@@ -36,6 +36,21 @@ not prevent you from playing; it does not mean that all ad-related data processi
 Read [Google's partner-site information](https://policies.google.com/technologies/partner-sites)
 and [Google's Privacy Policy](https://policies.google.com/privacy) for its handling,
 retention, international processing and privacy controls.
+
+## Optional game analytics — Google Analytics for Firebase
+
+If you choose **Share detailed analytics**, Google Analytics for Firebase receives app activity
+such as your first open, sessions and foreground play time, screens and shop sections visited,
+tutorial and stage attempts and results, skills selected, ad views and reward outcomes,
+and in-app purchase activity. Firebase uses an app-instance identifier
+and may process basic device and app details and approximate location. We use this data
+to understand how players use the game and where they get stuck. The game does not send
+your name, Game Center identifier, saved game or any internal run logs through Firebase.
+
+You can turn game analytics off in **Settings → Game analytics**. This stops future
+collection and clears analytics data stored by the SDK on your device. You can play
+regardless of your choice. See [Google's Privacy Policy](https://policies.google.com/privacy)
+for Google's processing and privacy controls.
 
 ## In-app purchases
 
@@ -74,7 +89,7 @@ contact us to ask about access to or deletion of support correspondence.
 
 ## Your choices and rights
 
-You can manage advertising consent in the game, tracking permission in device settings,
+You can manage game analytics and advertising consent in the game, tracking permission in device settings,
 Game Center through Apple, and local game data by deleting the app. Do not delete the
 app as a troubleshooting step unless you accept losing local progress.
 
